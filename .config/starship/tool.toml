@@ -1,0 +1,81 @@
+add_newline = true
+format = """
+[╭─](bright-black) $username$hostname$directory$git_branch$git_state$git_status$python$nodejs$golang$rust$zig$docker_context$fill$status$cmd_duration$jobs$time
+[╰─](bright-black)$character"""
+
+[fill]
+symbol = " "
+
+[character]
+success_symbol = "[❯](bold 16)"
+error_symbol = "[❯](bold red)"
+
+[username]
+format = "[$user]($style)@"
+style_user = "bright-white"
+
+[hostname]
+format = "[$hostname](bold yellow) "
+
+[directory]
+truncate_to_repo = false
+format = "[$path]($style)[$read_only](red) "
+style = "bold 16"
+read_only = " "
+truncation_length = 4
+truncation_symbol = "…/"
+
+[git_branch]
+format = "[$symbol$branch]($style) "
+symbol = " "
+style = "bright-white"
+
+[git_state]
+format = "[$state( $progress_current/$progress_total)](bold yellow) "
+
+[git_status]
+format = "$conflicted$stashed$deleted$renamed$modified$staged$untracked$ahead_behind"
+conflicted = "[!$count](bold red) "
+stashed = "[*$count](cyan) "
+deleted = "[-$count](red) "
+renamed = "[»$count](yellow) "
+modified = "[~$count](yellow) "
+staged = "[+$count](green) "
+untracked = "[?$count](bright-black) "
+ahead = "[⇡$count](cyan) "
+behind = "[⇣$count](cyan) "
+diverged = "[⇡$ahead_count⇣$behind_count](cyan) "
+
+[python]
+format = "[ ${version}( $virtualenv)](bright-black) "
+
+[nodejs]
+format = "[ $version](bright-black) "
+
+[golang]
+format = "[ $version](bright-black) "
+
+[rust]
+format = "[ $version](bright-black) "
+
+[zig]
+format = "[ $version](bright-black) "
+
+[docker_context]
+format = "[ $context](bright-black) "
+
+[status]
+disabled = false
+format = "[✘ $status](red)  "
+
+[cmd_duration]
+min_time = 2000
+format = "[$duration](yellow)  "
+
+[jobs]
+format = "[ $number](cyan)  "
+
+[time]
+disabled = false
+format = "[$time](bright-black)"
+time_format = "%H:%M"

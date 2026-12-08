@@ -1,0 +1,113 @@
+{
+    "logo": {
+        "source": "arch_small",
+        "color": {
+            "1": "38;5;16",
+            "2": "38;5;16"
+        },
+        "padding": {
+            "top": 4,
+            "right": 4
+        }
+    },
+    "display": {
+        "separator": "",
+        "key": {
+            "width": 13
+        },
+        "color": {
+            "keys": "38;5;16"
+        },
+        "bar": {
+            "width": 12,
+            "char": {
+                "elapsed": "━",
+                "total": "─"
+            },
+            "border": null,
+            "color": {
+                "elapsed": "38;5;16",
+                "total": "90"
+            }
+        },
+        "percent": {
+            "type": 3
+        }
+    },
+    "modules": [
+        {
+            "type": "title",
+            "format": "{#1;38;5;16}{user-name}{#90}@{#1;38;5;16}{host-name}{#}"
+        },
+        {
+            "type": "custom",
+            "format": "{#90}──────────────────────────────────{#}"
+        },
+        {
+            "type": "os",
+            "key": "  os",
+            "format": "{pretty-name}"
+        },
+        {
+            "type": "host",
+            "key": "  host",
+            "format": "{name}"
+        },
+        {
+            "type": "kernel",
+            "key": "  kernel",
+            "format": "{release}"
+        },
+        {
+            "type": "wm",
+            "key": "  wm",
+            "format": "{pretty-name} {version}"
+        },
+        {
+            "type": "uptime",
+            "key": "  uptime"
+        },
+        {
+            "type": "packages",
+            "key": "  packages"
+        },
+        {
+            "type": "custom",
+            "format": "{#90}──────────────────────────────────{#}"
+        },
+        {
+            "type": "cpu",
+            "key": "  cpu",
+            "format": "{name}"
+        },
+        {
+            "type": "memory",
+            "key": "  memory",
+            "format": "{percentage-bar}  {used} / {total}"
+        },
+        {
+            "type": "disk",
+            "key": "  disk",
+            "folders": "/",
+            "format": "{size-percentage-bar}  {size-used} / {size-total}"
+        },
+        {
+            "type": "battery",
+            "key": "  battery",
+            "format": "{capacity-bar}  {capacity}"
+        },
+        {
+            "type": "wifi",
+            "key": "  network",
+            "format": "{ssid}"
+        },
+        {
+            "type": "custom",
+            "format": "{#90}──────────────────────────────────{#}"
+        },
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+    ]
+}

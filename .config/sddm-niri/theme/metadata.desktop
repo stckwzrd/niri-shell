@@ -1,0 +1,8 @@
+[SddmGreeterTheme]
+Name=niri-lock
+Description=Login screen matching the niri lock screen
+Type=sddm-theme
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=niri-lock
+QtVersion=6

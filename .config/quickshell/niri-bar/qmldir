@@ -1,0 +1,36 @@
+singleton Theme Theme.qml
+singleton Sys Sys.qml
+T T.qml
+Slider Slider.qml
+Btn Btn.qml
+Cmd Cmd.qml
+BarItem BarItem.qml
+BarTip BarTip.qml
+Tile Tile.qml
+CheatSheet CheatSheet.qml
+BarModule BarModule.qml
+BarEditor BarEditor.qml
+AudioRow AudioRow.qml
+Profiles Profiles.qml
+Meter Meter.qml
+singleton Cfg Cfg.qml
+singleton Notifs Notifs.qml
+singleton Pins Pins.qml
+singleton Wid Wid.qml
+singleton Media Media.qml
+DeskWidget DeskWidget.qml
+ClockW ClockW.qml
+SysW SysW.qml
+NetW NetW.qml
+MediaW MediaW.qml
+CalW CalW.qml
+Spark Spark.qml
+DesktopLayer DesktopLayer.qml
+MediaPanel MediaPanel.qml
+LaunchPanel LaunchPanel.qml
+CalPanel CalPanel.qml
+singleton Rec Rec.qml
+singleton Walls Walls.qml
+WallPicker WallPicker.qml
+Toast Toast.qml
+Toasts Toasts.qml
